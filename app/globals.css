@@ -1,0 +1,24 @@
+:root { --bg:#f7f8fa; --kartu:#fff; --teks:#1b1f24; --redup:#5b6570; --garis:#dde1e6;
+        --pos:#1a7f45; --pos-bg:#e6f4ec; --neg:#c0392b; --neg-bg:#fbeae8; --warn:#8a5a00; --warn-bg:#fff4d6; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#14171a; --kartu:#1d2126; --teks:#e8eaed; --redup:#9aa4af; --garis:#323840;
+          --pos:#5fd08b; --pos-bg:#173524; --neg:#ff8a7a; --neg-bg:#3a1d19; --warn:#ffd36b; --warn-bg:#3a2e10; }
+}
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--teks); font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height:1.5; }
+main { max-width:720px; margin:0 auto; padding:24px 16px 48px; }
+h1 { font-size:1.5rem; margin:0 0 4px; }
+.sub { color:var(--redup); margin:0 0 20px; }
+textarea { width:100%; min-height:110px; padding:12px; border:1px solid var(--garis); border-radius:10px; background:var(--kartu); color:var(--teks); font:inherit; resize:vertical; }
+.contoh { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 20px; }
+.contoh button { border:1px solid var(--garis); background:var(--kartu); color:var(--teks); border-radius:999px; padding:6px 12px; font:inherit; font-size:.85rem; cursor:pointer; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+@media (max-width:520px) { .grid { grid-template-columns:1fr; } }
+.kartu { border-radius:12px; padding:14px 16px; border:1px solid var(--garis); background:var(--kartu); }
+.kartu h2 { font-size:.9rem; margin:0 0 6px; color:var(--redup); font-weight:600; }
+.kartu .hasil { font-size:1.25rem; font-weight:700; }
+.kartu small { color:var(--redup); }
+.positive { background:var(--pos-bg); border-color:var(--pos); } .positive .hasil { color:var(--pos); }
+.negative { background:var(--neg-bg); border-color:var(--neg); } .negative .hasil { color:var(--neg); }
+.info { margin-top:12px; padding:10px 14px; border-radius:10px; background:var(--warn-bg); color:var(--warn); }
+.catatan { margin-top:28px; font-size:.85rem; color:var(--redup); border-top:1px solid var(--garis); padding-top:14px; }
